@@ -1,0 +1,122 @@
+/* Reset default browser spacing */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Page background + center content */
+body{
+   background: #fff;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+/* Main container card */
+.container{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    width:400px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+/* Title */
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+
+/* Textarea styling */
+textarea{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    resize:none;
+    outline:none;
+    font-size:16px;
+}
+
+
+/* Labels */
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+    color:#444;
+}
+
+
+/* Dropdown + sliders */
+select, input[type="range"]{
+    width:100%;
+}
+
+
+/* Buttons container */
+.buttons{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+
+/* Buttons style */
+button{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#4facfe;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+
+/* Hover effect */
+button:hover{
+    background:#2d8cf0;
+}
+
+
+/* Click effect */
+button:active{
+    transform:scale(0.95);
+}
+
+/* toggle theme button */
+#mode{
+    position:fixed;
+    top:20px;
+    right:20px;
+
+    padding:12px 22px;
+    font-size:16px;
+    border:none;
+    border-radius:8px;
+    background:#222;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#mode:hover{
+    background:#444;
+    transform:scale(1.05);
+}
+
+#mode:active{
+    transform:scale(0.95);
+}
